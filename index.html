@@ -1,0 +1,135 @@
+<!-- Вставте фрагмент у режимі HTML-коду (</>) сторінки Moodle. JavaScript має бути дозволений для вашої ролі/курсу. -->
+<style>
+#module2-reflection{--c:#2c908d;--dark:#206f6d;--pale:#eaf6f5;--ink:#263238;--muted:#68777b;--line:#dce7e6}#module2-reflection *{box-sizing:border-box}#module2-reflection{margin:0;background:#f4f8f8;color:var(--ink);font:17px/1.45 Calibri,Arial,sans-serif}#module2-reflection .wrap{max-width:880px;margin:30px auto;padding:0 16px 36px}#module2-reflection header{margin-bottom:20px}#module2-reflection .eyebrow{font-size:13px;letter-spacing:.08em;text-transform:uppercase;font-weight:bold;color:var(--dark)}#module2-reflection h1{font-size:32px;color:var(--dark);margin:5px 0}#module2-reflection h2{font-size:26px;color:var(--dark);margin:5px 0}#module2-reflection .lead, #module2-reflection .intro, #module2-reflection .muted{color:var(--muted)}#module2-reflection .lead{margin:0}#module2-reflection .progress, #module2-reflection .page, #module2-reflection .result{background:white;border:1px solid var(--line);border-radius:17px;box-shadow:0 5px 20px #1a41400b}#module2-reflection .progress{padding:15px 19px;margin:20px 0 15px}#module2-reflection .ptop{display:flex;justify-content:space-between;font-weight:bold;margin-bottom:9px}#module2-reflection .track{height:8px;background:#e7eeee;border-radius:20px;overflow:hidden}#module2-reflection .fill{height:100%;width:33.33%;background:var(--c);transition:width .2s}#module2-reflection .page, #module2-reflection .result{padding:25px 28px}#module2-reflection .head{display:flex;justify-content:space-between;gap:12px;align-items:center}#module2-reflection .step{background:var(--pale);color:var(--dark);padding:5px 11px;border-radius:30px;font-size:14px;font-weight:bold;white-space:nowrap}#module2-reflection .intro{margin:5px 0 18px}#module2-reflection .question{padding:17px 0;border-top:1px solid var(--line)}#module2-reflection .question h3{font-size:19px;margin:0 0 11px}#module2-reflection .options{display:grid;gap:8px}#module2-reflection .option{display:flex;gap:10px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;cursor:pointer}#module2-reflection .option:hover{border-color:var(--c)}#module2-reflection .option:has(input:checked){background:var(--pale);border-color:var(--c)}#module2-reflection input{accent-color:var(--c);margin-top:4px;flex:none}#module2-reflection .nav, #module2-reflection .actions{display:flex;justify-content:space-between;gap:10px;margin-top:20px;flex-wrap:wrap}#module2-reflection button{border:0;border-radius:10px;padding:12px 21px;font:bold 16px Calibri,Arial;cursor:pointer}#module2-reflection .primary{background:var(--c);color:white}#module2-reflection .primary:hover{background:var(--dark)}#module2-reflection .secondary{background:#edf2f2;color:var(--ink)}#module2-reflection button:disabled{opacity:.45;cursor:not-allowed}#module2-reflection .note{font-size:14px;color:var(--muted);margin-top:12px}#module2-reflection .hidden{display:none!important}#module2-reflection .result h2{margin-top:3px}#module2-reflection .block{padding:16px 18px;background:#f7faf9;border-left:5px solid var(--c);border-radius:12px;margin:13px 0}#module2-reflection .block:nth-of-type(2){border-left-color:#d39a35}#module2-reflection .block:nth-of-type(3){border-left-color:#4c8cbd}#module2-reflection .block h3{margin:0 0 6px;font-size:19px}#module2-reflection .block p{margin:0}#module2-reflection footer{text-align:center;color:var(--muted);font-size:13px;margin-top:18px}@media(max-width:600px){#module2-reflection .wrap{margin:18px auto}#module2-reflection .page, #module2-reflection .result{padding:19px 16px}#module2-reflection h1{font-size:27px}#module2-reflection .head{align-items:flex-start;flex-direction:column}}@media print{#module2-reflection{background:white}#module2-reflection .wrap{margin:0}#module2-reflection .progress, #module2-reflection .nav, #module2-reflection .actions, #module2-reflection footer{display:none!important}#module2-reflection .page, #module2-reflection .result{box-shadow:none;border:0}}
+
+</style>
+<div id="module2-reflection"><main class="wrap">
+<header><div class="eyebrow">Рефлексія за результатами вивчення модуля</div><h1>Мій навчальний поступ</h1>
+<p class="lead">Оціни власний досвід, визнач, що вже вдалося опанувати, які аспекти потребують уваги та як ти плануєш застосовувати здобуті знання.</p></header>
+<div class="progress" id="progress"><div class="ptop"><span id="ptitle">Сторінка 1 із 3 · Мій навчальний поступ</span><span id="percent">33%</span></div><div class="track"><div class="fill" id="fill"></div></div></div>
+<form id="form">
+<section class="page" data-page="0"><div class="head"><div><div class="eyebrow">Етап 1</div><h2>Мій навчальний поступ</h2></div><span class="step">1 / 3</span></div><p class="intro">Оціни, що ти зрозумів / зрозуміла та які нові знання й уміння здобув / здобула.</p>
+<div class="question" data-q="q1"><h3>1. Як змінилося твоє розуміння ролі цифрових технологій в освітньому процесі?</h3><div class="options">
+<label class="option"><input type="radio" name="q1" value="a">А. Почав / почала розглядати їх як засіб досягнення конкретних дидактичних цілей.</label>
+<label class="option"><input type="radio" name="q1" value="b">Б. Усвідомив / усвідомила, що вони розширюють можливості організації навчання та взаємодії.</label>
+<label class="option"><input type="radio" name="q1" value="c">В. Зрозумів / зрозуміла, що цифрові технології не завжди є необхідними для навчання.</label>
+<label class="option"><input type="radio" name="q1" value="d">Г. Моє розуміння суттєво не змінилося.</label></div></div>
+<div class="question" data-q="q2"><h3>2. Наскільки добре ти орієнтуєшся у функціональній класифікації цифрових технологій навчання?</h3><div class="options">
+<label class="option"><input type="radio" name="q2" value="a">А. Впевнено розрізняю основні класи та їх призначення.</label>
+<label class="option"><input type="radio" name="q2" value="b">Б. Розумію більшість класів, але деякі ще потребують уточнення.</label>
+<label class="option"><input type="radio" name="q2" value="c">В. Можу розпізнати окремі класи за прикладами сервісів.</label>
+<label class="option"><input type="radio" name="q2" value="d">Г. Мені потрібно ще раз опрацювати класифікацію.</label></div></div>
+<div class="question" data-q="q3"><h3>3. Що найбільше допомогло тобі систематизувати знання про цифрові сервіси?</h3><div class="options">
+<label class="option"><input type="radio" name="q3" value="a">А. Дослідження функціональних можливостей конкретного сервісу.</label>
+<label class="option"><input type="radio" name="q3" value="b">Б. Створення карти цифрових сервісів («Цифровий пазл»).</label>
+<label class="option"><input type="radio" name="q3" value="c">В. Проєктування навчального рішення.</label>
+<label class="option"><input type="radio" name="q3" value="d">Г. Опрацювання теоретичного матеріалу.</label>
+<label class="option"><input type="radio" name="q3" value="e">Д. Поєднання всіх видів діяльності.</label></div></div></section>
+
+<section class="page hidden" data-page="1"><div class="head"><div><div class="eyebrow">Етап 2</div><h2>Мої зони розвитку</h2></div><span class="step">2 / 3</span></div><p class="intro">Проаналізуй, що вдавалося легко, а що потребує додаткової уваги.</p>
+<div class="question" data-q="q4"><h3>4. На що ти насамперед звертатимеш увагу під час добору цифрового сервісу для уроку?</h3><div class="options">
+<label class="option"><input type="radio" name="q4" value="a">А. На відповідність дидактичній меті та очікуваним результатам навчання.</label>
+<label class="option"><input type="radio" name="q4" value="b">Б. На функціональні можливості сервісу.</label>
+<label class="option"><input type="radio" name="q4" value="c">В. На зручність використання та доступність для учнів.</label>
+<label class="option"><input type="radio" name="q4" value="d">Г. На популярність і сучасність сервісу.</label></div></div>
+<div class="question" data-q="q5"><h3>5. Що було найскладнішим під час дослідження обраного цифрового сервісу?</h3><div class="options">
+<label class="option"><input type="radio" name="q5" value="a">А. Визначити його основне призначення та функціональні можливості.</label>
+<label class="option"><input type="radio" name="q5" value="b">Б. Виявити дидактичний потенціал.</label>
+<label class="option"><input type="radio" name="q5" value="c">В. Визначити переваги й обмеження використання.</label>
+<label class="option"><input type="radio" name="q5" value="d">Г. Запропонувати приклад застосування у викладанні конкретного предмета.</label>
+<label class="option"><input type="radio" name="q5" value="e">Д. Складнощів практично не виникло.</label></div></div>
+<div class="question" data-q="q6"><h3>6. Наскільки успішно тобі вдалося перетворити можливості цифрового сервісу на конкретне навчальне рішення?</h3><div class="options">
+<label class="option"><input type="radio" name="q6" value="a">А. Повністю вдалося розробити педагогічно обґрунтоване рішення.</label>
+<label class="option"><input type="radio" name="q6" value="b">Б. Вдалося запропонувати ідею, але її ще потрібно доопрацювати.</label>
+<label class="option"><input type="radio" name="q6" value="c">В. Було складно визначити, як саме інтегрувати сервіс у навчання.</label>
+<label class="option"><input type="radio" name="q6" value="d">Г. Потребую додаткових прикладів і практики.</label></div></div>
+<div class="question" data-q="q7"><h3>7. Наскільки впевнено ти тепер можеш самостійно обрати цифровий сервіс відповідно до навчальної мети?</h3><div class="options">
+<label class="option"><input type="radio" name="q7" value="a">А. Впевнено — можу обґрунтувати свій вибір.</label>
+<label class="option"><input type="radio" name="q7" value="b">Б. Загалом впевнено, але іноді потребую додаткової інформації.</label>
+<label class="option"><input type="radio" name="q7" value="c">В. Можу обрати сервіс, але маю труднощі з педагогічним обґрунтуванням.</label>
+<label class="option"><input type="radio" name="q7" value="d">Г. Поки що потребую допомоги та додаткової практики.</label></div></div></section>
+
+<section class="page hidden" data-page="2"><div class="head"><div><div class="eyebrow">Етап 3</div><h2>Мій наступний крок</h2></div><span class="step">3 / 3</span></div><p class="intro">Визнач, як ти плануєш використовувати здобутий досвід у майбутній педагогічній діяльності.</p>
+<div class="question" data-q="q8"><h3>8. Які можливості інтерактивної дошки ти вважаєш найбільш перспективними для навчання?</h3><div class="options">
+<label class="option"><input type="radio" name="q8" value="a">А. Візуалізація навчального матеріалу.</label>
+<label class="option"><input type="radio" name="q8" value="b">Б. Організація спільної роботи та взаємодії учнів.</label>
+<label class="option"><input type="radio" name="q8" value="c">В. Моделювання, дослідження та розв'язування навчальних завдань.</label>
+<label class="option"><input type="radio" name="q8" value="d">Г. Створення інтерактивних вправ і завдань.</label>
+<label class="option"><input type="radio" name="q8" value="e">Д. Поєднання різних можливостей залежно від навчальної мети.</label></div></div>
+<div class="question" data-q="q9"><h3>9. Що тобі дала колективна робота за методом «Шість капелюхів мислення»?</h3><div class="options">
+<label class="option"><input type="radio" name="q9" value="a">А. Можливість побачити переваги інтерактивної дошки з різних позицій.</label>
+<label class="option"><input type="radio" name="q9" value="b">Б. Усвідомлення можливих обмежень і проблем її використання.</label>
+<label class="option"><input type="radio" name="q9" value="c">В. Нові ідеї щодо застосування інтерактивної дошки.</label>
+<label class="option"><input type="radio" name="q9" value="d">Г. Досвід аргументації та колективного ухвалення рішень.</label>
+<label class="option"><input type="radio" name="q9" value="e">Д. Усе перелічене.</label></div></div>
+<div class="question" data-q="q10"><h3>10. Що з вивченого в модулі ти насамперед готовий / готова використати у своїй майбутній педагогічній діяльності?</h3><div class="options">
+<label class="option"><input type="radio" name="q10" value="a">А. Принципи та критерії добору цифрових технологій.</label>
+<label class="option"><input type="radio" name="q10" value="b">Б. Створення інтерактивних навчальних матеріалів.</label>
+<label class="option"><input type="radio" name="q10" value="c">В. Використання інтерактивних дошок.</label>
+<label class="option"><input type="radio" name="q10" value="d">Г. Організацію колективної та проєктної діяльності.</label>
+<label class="option"><input type="radio" name="q10" value="e">Д. Проєктування навчальних рішень із використанням цифрових сервісів.</label></div></div>
+<div class="question" data-q="q11"><h3>11. Як би ти завершив / завершила речення «Після вивчення цього модуля я зрозумів / зрозуміла, що…»?</h3><div class="options">
+<label class="option"><input type="radio" name="q11" value="a">А. Цифровий сервіс потрібно добирати не за популярністю, а за дидактичною доцільністю.</label>
+<label class="option"><input type="radio" name="q11" value="b">Б. Один цифровий сервіс може мати різні можливості використання в навчанні.</label>
+<label class="option"><input type="radio" name="q11" value="c">В. Ефективне використання цифрових технологій потребує педагогічного проєктування.</label>
+<label class="option"><input type="radio" name="q11" value="d">Г. Цифрові технології відкривають нові можливості для активної та спільної навчальної діяльності.</label>
+<label class="option"><input type="radio" name="q11" value="e">Д. Усе перелічене.</label></div></div></section>
+<div class="nav"><button type="button" class="secondary" id="prev" disabled>← Назад</button><button type="button" class="primary" id="next">Далі →</button></div>
+<p class="note" id="note">Обери одну відповідь у кожному запитанні, щоб перейти далі. Відповіді зберігаються під час переходів між сторінками.</p></form>
+
+<section class="result hidden" id="result"><div class="eyebrow">Завершення рефлексії</div><h2>Висновок за результатами рефлексії Модуля 2</h2>
+<p class="muted">Це узагальнення твоєї самооцінки, а не оцінка навчальних досягнень.</p>
+<div class="block"><h3>Мій навчальний поступ</h3><p id="r1"></p></div>
+<div class="block"><h3>Мої зони розвитку</h3><p id="r2"></p></div>
+<div class="block"><h3>Мій наступний крок</h3><p id="r3"></p></div>
+<div class="actions"><button class="primary" type="button" id="download">Завантажити висновок</button><button class="secondary" type="button" id="print">Друкувати / зберегти як PDF</button><button class="secondary" type="button" id="again">Пройти ще раз</button></div>
+<p class="note">Збережи цей підсумок, щоб повернутися до нього під час планування власного навчального заняття.</p></section>
+<footer>Рефлексивний інструмент · Цифрові технології навчання</footer></main></div>
+<script>
+(()=>{const form=document.querySelector('#form'),pages=[...document.querySelectorAll('.page')],names=['Мій навчальний поступ','Мої зони розвитку','Мій наступний крок'];let page=0,ans={};
+const $=id=>document.getElementById(id);
+form.addEventListener('change',e=>{if(e.target.type==='radio'){ans[e.target.name]=e.target.value;}});
+function update(){pages.forEach((p,i)=>p.classList.toggle('hidden',i!==page));$('prev').disabled=page===0;$('next').textContent=page===2?'Завершити рефлексію':'Далі →';$('fill').style.width=((page+1)*100/3)+'%';$('percent').textContent=Math.round((page+1)*100/3)+'%';$('ptitle').textContent=`Сторінка ${page+1} із 3 · ${names[page]}`}
+function complete(){return [...pages[page].querySelectorAll('.question')].every(q=>ans[q.dataset.q])}
+$('prev').onclick=()=>{if(page){page--;update();scrollTo(0,0)}};
+$('next').onclick=()=>{if(!complete()){let q=[...pages[page].querySelectorAll('.question')].find(q=>!ans[q.dataset.q]);q.scrollIntoView({behavior:'smooth',block:'center'});$('note').textContent='Будь ласка, обери відповідь у кожному запитанні на цій сторінці.';return}if(page<2){page++;update();scrollTo(0,0)}else finish()};
+const pick=(q,map)=>map[ans[q]]||'';
+function finish(){
+let p='Ти осмислив / осмислила роль цифрових технологій та оцінив / оцінила власне розуміння їх функціональної класифікації. ';
+p+=pick('q1',{a:'Ти пов’язуєш використання цифрових технологій із досягненням конкретних дидактичних цілей. ',b:'Ти відзначаєш їхній потенціал для організації навчання та взаємодії. ',c:'Ти враховуєш, що доцільність цифрових технологій залежить від навчальної ситуації. ',d:'Варто ще раз повернутися до ключових ідей теми, щоб осмислити роль цифрових технологій. '});
+p+=pick('q2',{a:'Ти впевнено розрізняєш основні класи цифрових технологій. ',b:'Ти орієнтуєшся у більшості класів, хоча деякі потребують уточнення. ',c:'Ти вже розпізнаєш окремі класи за прикладами сервісів. ',d:'Повторне опрацювання класифікації допоможе систематизувати знання. '});
+$('r1').textContent=p;
+let d=pick('q5',{a:'Варто додатково потренуватися визначати призначення та функціональні можливості сервісу. ',b:'Зверни увагу на виявлення дидактичного потенціалу сервісу. ',c:'Корисно детальніше аналізувати переваги й обмеження сервісів. ',d:'Потрібно більше практики у створенні прикладів застосування сервісу на уроці. ',e:'Ти зазначив / зазначила, що суттєвих труднощів під час дослідження сервісу не виникло. '});
+d+=pick('q6',{a:'Ти оцінюєш власне проєктування як успішне; продовжуй перевіряти відповідність рішення навчальній меті. ',b:'Запропоновану ідею можна розвинути, уточнивши діяльність учнів та очікуваний результат. ',c:'Варто попрацювати над переходом від функцій сервісу до конкретного сценарію навчальної діяльності. ',d:'Додаткові приклади й практичні вправи допоможуть зміцнити впевненість. '});
+d+=pick('q7',{a:'Ти впевнено добираєш та обґрунтовуєш цифровий сервіс. ',b:'Ти загалом упевнено добираєш сервіси, але іноді потребуєш додаткової інформації. ',c:'Тобі варто посилити педагогічне обґрунтування вибору сервісу. ',d:'Почни з використання критеріїв добору та аналізу готових педагогічних рішень. '});
+d+=pick('q4',{a:'Ти орієнтуєшся на відповідність дидактичній меті — це важливий орієнтир. ',b:'Поєднуй аналіз функцій сервісу з перевіркою їх відповідності навчальній меті. ',c:'Окрім зручності й доступності, перевіряй, чи допомагає сервіс досягти очікуваних результатів. ',d:'Популярність сервісу сама по собі не гарантує педагогічної доцільності.'});
+$('r2').textContent=d;
+let n=pick('q8',{a:'Тебе зацікавила візуалізація навчального матеріалу. ',b:'Ти бачиш цінність інтерактивної дошки в організації спільної роботи. ',c:'Тебе приваблюють можливості моделювання та дослідження. ',d:'Ти плануєш використовувати дошку для інтерактивних вправ. ',e:'Ти прагнеш поєднувати можливості дошки залежно від навчальної мети. '});
+n+=pick('q9',{a:'Колективна робота допомогла побачити переваги дошки з різних позицій. ',b:'Особливо важливим стало усвідомлення обмежень її використання. ',c:'Результатом роботи стали нові ідеї. ',d:'Ти відзначив / відзначила цінність аргументації та спільного ухвалення рішень. ',e:'Ти отримав / отримала комплексний досвід аналізу можливостей інтерактивної дошки. '});
+n+=pick('q10',{a:'Твій наступний крок — застосувати принципи та критерії добору цифрових технологій. ',b:'Спробуй створити власний інтерактивний навчальний матеріал. ',c:'Заплануй використання інтерактивної дошки у фрагменті уроку. ',d:'Використай цифрові інструменти для організації колективної або проєктної діяльності. ',e:'Розроби навчальне рішення з використанням обраного цифрового сервісу. '});
+n+=pick('q11',{a:'Ти підкреслюєш важливість дидактичної доцільності під час вибору сервісу.',b:'Ти усвідомлюєш, що один сервіс може підтримувати різні види навчальної діяльності.',c:'Ти відзначаєш значення педагогічного проєктування для ефективного використання технологій.',d:'Ти бачиш потенціал цифрових технологій для активної та спільної навчальної діяльності.',e:'Ти пов’язуєш ефективність цифрових технологій із поєднанням усіх цих аспектів.'});
+$('r3').textContent=n;form.classList.add('hidden');$('progress').classList.add('hidden');$('result').classList.remove('hidden');scrollTo(0,0);
+}
+
+$('download').onclick=()=>{
+  const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const sections=[
+    ['Мій навчальний поступ',$('r1').textContent],
+    ['Мої зони розвитку',$('r2').textContent],
+    ['Мій наступний крок',$('r3').textContent]
+  ];
+  const doc=`<!doctype html><html><head><meta charset="utf-8"><title>Висновок за результатами рефлексії Модуля 2</title>
+  <style>body{font-family:Calibri,Arial,sans-serif;color:#263238;line-height:1.5;margin:2.5cm}h1{color:#206f6d;font-size:20pt;text-align:center;margin-bottom:28px}h2{color:#2c908d;font-size:15pt;margin-top:22px}p{font-size:12pt;text-align:justify}</style></head><body>
+  <h1>Висновок за результатами рефлексії Модуля 2</h1>
+  ${sections.map(([h,t])=>`<h2>${esc(h)}</h2><p>${esc(t)}</p>`).join('')}
+  </body></html>`;
+  const blob=new Blob(['\ufeff',doc],{type:'application/msword'});
+  const url=URL.createObjectURL(blob),a=document.createElement('a');
+  a.href=url;a.download='Vysnovok_refleksiia_Modul_2.doc';document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+};
+$('print').onclick=()=>print();
+$('again').onclick=()=>{ans={};form.reset();$('result').classList.add('hidden');form.classList.remove('hidden');$('progress').classList.remove('hidden');page=0;update();scrollTo(0,0)};
+update();
+})();
+</script>
